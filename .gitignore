@@ -1,0 +1,6 @@
+__pycache__/
+app_original/
+model/
+outputs/
+exploratory/
+main_experiment/
