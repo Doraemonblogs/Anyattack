@@ -4,3 +4,12 @@ model/
 outputs/
 exploratory/
 main_experiment/
+compare/
+composed_results/
+ablation/
+ASR_results/
+CLIPScore_results/
+jailbreak_results/
+Lpips_results/
+main_experiment/
+shell/

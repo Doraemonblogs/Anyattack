@@ -5,15 +5,15 @@ defaults:
 
 data:
   batch_size: 1
-  num_samples: 200
-  output: "./our_results/mattack"
-  cle_data_path: "dataset/clean_images"
-  tgt_data_path: "dataset/target_images"
+  num_samples: 3
+  output: "./test/any_8"
+  cle_data_path: "test/1"
+  tgt_data_path: "test/2"
 
 optim:
   alpha: 1.0
-  epsilon: 16
-  steps: 300
+  epsilon: 8
+  steps: 100
 
 model:
   input_res: 512

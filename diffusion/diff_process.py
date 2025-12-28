@@ -46,7 +46,7 @@ def retrieve_timesteps(
     return timesteps, num_inference_steps
 
 def diff_process(pipe, scheduler, args, imgs, prompt_embedding, negative_prompt_embeds, device, generator,
-                 batch_size=1, num_images_per_prompt=1, defense="none", **kwargs):
+                 batch_size=1, num_images_per_prompt=1, **kwargs):
 
     pipe._interrupt = False
     pipe._guidance_scale = args.scale
